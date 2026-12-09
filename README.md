@@ -2,9 +2,13 @@
 * Glosario:
 
 > E   : Eventos.
+
 > E.M : Espacio Muestral.
+
 > No  : No pertenece a X Evento.
+
 > Y   : X Evento delimitando a Y Evento.
+
 > O   : X Evento añadiendo Y Evento.
 
 * Formulas:
