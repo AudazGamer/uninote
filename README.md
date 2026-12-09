@@ -28,13 +28,17 @@ P. Union "o"
 
 - PUNTO
   > Descripción
+  
   > Condiciones
 
 - ANÁLISIS DE DATOS
   > Espacio Muestral
+  
   > Eventos Posibles
+  
   > Evaluación de condiciones
 
 - CONCLUSIONES
   > Explicación de casos limite (imposibles o de 0%)
+  
   > Conclusión de condiciones
